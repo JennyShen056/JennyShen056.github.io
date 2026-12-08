@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I'll be joining <span style="color: #eb1000; font-weight: 600;">Adobe <i class="ti ti-brand-adobe"></i></span> as a Research Intern this summer. See you in San Jose!
+I'll be joining <span style="color: var(--global-theme-color); font-weight: 600;">Adobe <i class="ti ti-brand-adobe"></i></span> as a Research Intern this summer. See you in San Jose!

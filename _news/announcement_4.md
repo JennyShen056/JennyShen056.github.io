@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My first-author paper [*Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards*](https://arxiv.org/abs/2510.01167) got accepted to <span style="color: #3b82f6; font-weight: 600;">ICML</span>! 🎉
+My first-author paper [*Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards*](https://arxiv.org/abs/2510.01167) got accepted to <span style="color: var(--global-theme-color); font-weight: 600;">ICML</span>! 🎉
