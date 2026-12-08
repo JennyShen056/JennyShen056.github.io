@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I'll be attending ICML 2026 to present two papers. See you in Seoul!
+I'll be attending <span style="color: #3b82f6; font-weight: 600;">ICML 2026</span> to present two papers. See you in Seoul! 🇰🇷
