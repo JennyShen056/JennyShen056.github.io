@@ -400,7 +400,7 @@ ninja.data = [{
           section: "News",},{id: "news-i-will-be-attending-neurips-in-san-diego-and-presenting-my-new-work-at-the-math-ai-workshop-see-you-there",
           title: 'I will be attending NeurIPS in San Diego 🏄 and presenting my new...',
           description: "",
-          section: "News",},{id: "news-my-first-author-paper-simultaneous-multi-objective-alignment-across-verifiable-and-non-verifiable-rewards-got-accepted-to-icml-see-you-in-seoul",
+          section: "News",},{id: "news-my-first-author-paper-simultaneous-multi-objective-alignment-across-verifiable-and-non-verifiable-rewards-got-accepted-to-icml",
           title: 'My first-author paper Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards got accepted...',
           description: "",
           section: "News",},{id: "news-i-ll-be-joining-adobe-as-a-research-intern-this-summer-see-you-in-san-jose",
