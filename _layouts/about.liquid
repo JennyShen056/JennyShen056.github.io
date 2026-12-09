@@ -15,6 +15,7 @@ layout: default
   </header>
 
   <article>
+    <div class="intro">
     {% if page.profile %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
         {% if page.profile.image %}
@@ -31,6 +32,7 @@ layout: default
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
             cache_bust=true
           %}
+          {% include profile_links.liquid %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
@@ -39,10 +41,11 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+    </div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2 class="mt-4 mb-3">
+      <h2 class="mt-4 mb-3 section-heading">
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       <div class="mb-4">
@@ -60,11 +63,15 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2 class="mt-4">
+      <h2 class="mt-5 section-heading">
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected Publications</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
+
+    <!-- Miscellaneous: awards, services and teaching -->
+    {% capture miscellaneous %}{% include miscellaneous.md %}{% endcapture %}
+    <div class="miscellaneous">{{ miscellaneous | markdownify }}</div>
 
     <!-- Social -->
     {% if page.social %}

@@ -1503,3 +1503,100 @@ figure.cover {
 mjx-container[jax="CHTML"][display="true"] {
   overflow-x: auto;
 }
+
+// Typography: Inter instead of the theme's Roboto Light
+body,
+.navbar,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-title,
+abbr,
+.badge {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  font-weight: 400;
+  font-size: 0.97rem;
+}
+
+strong,
+b {
+  font-weight: 600;
+}
+
+// Bold page title and homepage section headings
+.post-title,
+article > h2,
+.miscellaneous h2 {
+  font-weight: 600;
+}
+
+// Thin divider above each homepage section (News / Selected Publications / Miscellaneous)
+.section-heading {
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1.5rem;
+}
+
+// Colored sub-headings inside Miscellaneous (Awards / Services / Teaching)
+.miscellaneous .misc-heading {
+  color: var(--global-theme-color);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+// Intro above News: bold-only highlights, and lists that stay beside the photo
+.intro {
+  .hl {
+    font-weight: 600;
+  }
+
+  ul {
+    overflow: hidden;
+  }
+
+  // "Most broadly" callout: tinted background with an accent bar
+  .broadly {
+    clear: both;
+    background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
+    border-left: 3px solid var(--global-theme-color);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+  }
+}
+
+.profile-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+  font-size: 1.35rem;
+
+  a {
+    color: var(--global-text-color);
+    transition: opacity 0.15s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    // brand colors where the logo has one (GitHub / X are monochrome by design)
+    &.linkedin {
+      color: #0a66c2;
+    }
+
+    &.scholar {
+      color: #4285f4;
+    }
+
+    &.email {
+      color: #56b4e9;
+    }
+  }
+}

@@ -10,8 +10,8 @@
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$brick-red-color};
-  --global-hover-color: #{$brick-red-color};
+  --global-theme-color: #{$okabe-blue-color};
+  --global-hover-color: #{$okabe-blue-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -82,8 +82,8 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{color.adjust($brick-red-color, $lightness: 15%)};
-  --global-hover-color: #{color.adjust($brick-red-color, $lightness: 15%)};
+  --global-theme-color: #{$okabe-sky-blue-color};
+  --global-hover-color: #{$okabe-sky-blue-color};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-light};
   --global-footer-text-color: #{$grey-color-dark};
@@ -158,4 +158,23 @@ html[data-theme-setting="light"] {
     padding-top: 12px;
     display: block;
   }
+}
+
+// News keeps the original brick red (lightened in dark mode for contrast)
+.news,
+.news-red {
+  --global-theme-color: #{$brick-red-color};
+  --global-hover-color: #{$brick-red-color};
+}
+
+html[data-theme="dark"] .news,
+html[data-theme="dark"] .news-red {
+  --global-theme-color: #{color.adjust($brick-red-color, $lightness: 20%)};
+  --global-hover-color: #{color.adjust($brick-red-color, $lightness: 20%)};
+}
+
+// Red bold text outside News (e.g., in Miscellaneous)
+.news-red {
+  color: var(--global-theme-color);
+  font-weight: 600;
 }

@@ -17,7 +17,7 @@
         {% for item in news limit: news_limit %}
           <tr style="vertical-align: top">
             <th scope="row" style="width: 22%; padding-bottom: 0.6rem; padding-right: 1rem; white-space: nowrap">
-              {{ item.date | date: '%b %d, %Y' }}
+              {{ item.date | date: '%b %Y' }}
             </th>
             <td style="padding-bottom: 0.6rem">
               {% if item.inline %}

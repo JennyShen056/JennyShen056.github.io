@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: 2nd-year CSE PhD student @UCSD | La Jolla, CA
+subtitle: 3rd-year CSE PhD student @UCSD | La Jolla, CA
 
 
 profile:
@@ -13,12 +13,12 @@ profile:
 
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # social icons now sit under the profile photo
 
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 8 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
@@ -26,25 +26,23 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<div markdown="1" style="overflow: hidden; padding-left: 0.35rem;">
+<div markdown="1">
 
-Hi, welcome to my homepage! I'm a second-year PhD student in Computer Science at the University of California, San Diego, advised by [Prof. Prithviraj (Raj) Ammanabrolu](https://prithvirajva.com/) at [Pearls Lab](https://pearls-lab.github.io/)🧋.
+Hi, welcome to my homepage! I'm a third-year PhD student in Computer Science at the University of California, San Diego, advised by [Prof. Prithviraj (Raj) Ammanabrolu](https://prithvirajva.com/) at [Pearls Lab](https://pearls-lab.github.io/)🧋.
 
-My research focuses on building **capable, adaptive, and trustworthy LLM agents** that can reason, use tools, collaborate, and improve from experience. I am especially interested in:
+My research focuses on building <span class="hl">capable, adaptive, and trustworthy LLM agents</span> that can reason, collaborate, and improve from experience. I study <span class="hl">reinforcement learning</span> and other post-training methods for agents in interactive and multi-agent settings, along complementary axes:
 
-- **[Pluralistic alignment & personalization](https://arxiv.org/abs/2510.01167)** — adapting agents to diverse user preferences, values, and needs
-- **[Reasoning, planning & self-improvement](https://aclanthology.org/2025.emnlp-main.152.pdf)** — helping agents choose better actions in long-horizon, open-ended tasks
+- **Reasoning & self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152.pdf)): helping agents reason, explore, and improve from experience on long-horizon, open-ended tasks.
+- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): aligning agents with diverse, sometimes conflicting human objectives through better reward signals and preference optimization.
+- **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): adapting agents to diverse user preferences and values, using simulated users to train and evaluate them.
+
+<p class="broadly">Most broadly, I am interested in keeping increasingly capable agents <span class="hl">safe and aligned</span>: designing RL environments and reward signals that resist reward hacking, building reliable evaluations and scalable oversight for agentic systems, and ensuring agents stay aligned with diverse human values as they recursively improve themselves.</p>
 
 </div>
 
 <div style="clear: both;"></div>
 
-Across these directions, I develop methods that help agents:
-- **Infer user intent** through interaction and translate it into scalable reward and evaluation signals
-- **Learn and be evaluated** on tasks where success is hard to verify automatically
-- **Coordinate in multi-agent settings** via reinforcement learning for better human-agent and agent-agent collaboration
-
 <!-- **Long-term goal.** Build **safe, controllable agentic systems** that reliably complete economically valuable work in the wild, and understand their social and ethical impact when embedded in real decision-making pipelines. -->
 
-I previously interned at <img src="{{ '/assets/img/ty_logo.jpg' | relative_url }}" alt="Tongyi Lab Logo" style="height: 1em; vertical-align: middle; margin: 0 0em;"> Alibaba Tongyi Lab with [Dr. Liuyi Yao](https://osier-yi.github.io/), working on role-play agents and reasoning. Before UCSD, I completed my Master's in Interdisciplinary Data Science at 💙 Duke University, working with [Prof. Brandon T. Fain](https://sites.duke.edu/btfain/) and [Prof. Bruce W. Rogers](https://surgery.duke.edu/profile/bruce-w-rogers), and received my Bachelor’s degree from the 🇦🇺 University of Melbourne in Economics and Finance with a minor in Statistics.
+I previously interned at <i class="ti ti-brand-adobe" style="color: #eb1000;"></i> Adobe Research with Drs. [Tong Yu](https://research.adobe.com/person/tong-yu/), [Sungchul Kim](https://research.adobe.com/person/sungchul-kim/), [Rui Wang](https://research.adobe.com/person/rui-wang/), and [Junda Wu](https://joshuawu1997.github.io/), and at <img src="{{ '/assets/img/ty_logo.jpg' | relative_url }}" alt="Tongyi Lab Logo" style="height: 1em; vertical-align: middle; margin: 0 0em;"> Alibaba Tongyi Lab with Dr. [Liuyi Yao](https://osier-yi.github.io/). Before UCSD, I completed my Master's in Interdisciplinary Data Science at 💙 Duke University, working with [Prof. Brandon T. Fain](https://sites.duke.edu/btfain/) and [Prof. Bruce W. Rogers](https://surgery.duke.edu/profile/bruce-w-rogers), and received my Bachelor’s degree from the 🇦🇺 University of Melbourne in Economics and Finance (minor in Statistics).
 
