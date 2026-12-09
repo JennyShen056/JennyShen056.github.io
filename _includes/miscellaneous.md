@@ -17,4 +17,4 @@
 
 <h4 class="misc-heading">Beyond Research</h4>
 
-I love watching football ⚽ — my all-time favorite player is <span class="news-red">Cristiano Ronaldo</span>! I also play the guzheng (Chinese zither), Grade 10, and love traveling around the world 🌍.
+I love watching football ⚽ — my all-time favorite player is <span class="news-red">Cristiano Ronaldo</span>! I'm also a Grade 10 guzheng (Chinese zither) player and love traveling around the world 🌍.

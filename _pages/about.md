@@ -36,7 +36,7 @@ My research focuses on building <span class="hl">capable, adaptive, and trustwor
 - **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): aligning agents with diverse, sometimes conflicting human objectives through better reward signals and preference optimization.
 - **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): adapting agents to diverse user preferences and values, using simulated users to train and evaluate them.
 
-<p class="broadly">Most broadly, I am interested in keeping increasingly capable agents <span class="hl">safe and aligned</span>: designing RL environments and reward signals that resist reward hacking, building reliable evaluations and scalable oversight for agentic systems, and ensuring agents stay aligned with diverse human values as they recursively improve themselves.</p>
+<p class="broadly">Most broadly, I am interested in keeping increasingly capable agents <span class="hl">safe and aligned</span>: designing RL environments and reward signals robust to reward hacking, developing reliable evaluations and scalable oversight for <span style="white-space: nowrap;">hard-to-verify</span> tasks, and maintaining alignment with diverse human values as agents learn and improve from experience.</p>
 
 </div>
 
