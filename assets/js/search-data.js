@@ -409,6 +409,12 @@ ninja.data = [{
           section: "News",},{id: "news-i-ll-be-attending-icml-2026-to-present-two-papers-see-you-in-seoul",
           title: 'I’ll be attending ICML 2026 to present two papers. See you in Seoul!...',
           description: "",
+          section: "News",},{id: "news-check-out-our-latest-preprint-persona-learning-from-feedback-for-personalized-ai-assistants",
+          title: 'Check out our latest preprint, Persona Learning from Feedback for Personalized AI Assistants!...',
+          description: "",
+          section: "News",},{id: "news-i-m-actively-looking-for-2027-summer-research-intern-feel-free-to-reach-out",
+          title: 'I’m actively looking for 2027 summer research intern, feel free to reach out!...',
+          description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
@@ -466,7 +472,7 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/JennyShen056# your GitHub user name", "_blank");
+          window.open("https://github.com/JennyShen056", "_blank");
         },
       },{
         id: 'social-linkedin',
