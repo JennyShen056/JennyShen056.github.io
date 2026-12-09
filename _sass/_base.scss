@@ -1529,6 +1529,12 @@ b {
   font-weight: 600;
 }
 
+// News is a table: undo MDB's light, smaller table-cell text so it matches the body
+.news td {
+  font-weight: 400;
+  font-size: inherit;
+}
+
 // Bold page title and homepage section headings
 .post-title,
 article > h2,
