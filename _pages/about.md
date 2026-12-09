@@ -33,8 +33,8 @@ Hi, welcome to my homepage! I'm a third-year PhD student in Computer Science at 
 My research focuses on building <span class="hl">capable, adaptive, and trustworthy LLM agents</span> that can reason, collaborate, and improve from experience. I study <span class="hl">reinforcement learning</span> and other post-training methods for agents in interactive and multi-agent settings, along complementary axes:
 
 - **Reasoning & self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152.pdf)): helping agents reason, explore, and improve from experience on long-horizon, open-ended tasks.
-- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): aligning agents with diverse, sometimes conflicting human objectives through better reward signals and preference optimization.
-- **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): adapting agents to diverse user preferences and values, using simulated users to train and evaluate them.
+- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): designing reward signals and preference optimization methods to align agents with multiple, potentially conflicting objectives across verifiable and non-verifiable tasks.
+- **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): enabling agents to learn from user feedback and adapt to evolving individual preferences, using simulated users for training and evaluation.
 
 <p class="broadly">Most broadly, I am interested in keeping increasingly capable agents <span class="hl">safe and aligned</span>: designing RL environments and reward signals robust to reward hacking, developing reliable evaluations and scalable oversight for <span style="white-space: nowrap;">hard-to-verify</span> tasks, and maintaining alignment with diverse human values as agents learn and improve from experience.</p>
 
