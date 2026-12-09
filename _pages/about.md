@@ -30,17 +30,13 @@ latest_posts:
 
 Hi, welcome to my homepage! I'm a third-year PhD student in Computer Science at the University of California, San Diego, advised by [Prof. Prithviraj (Raj) Ammanabrolu](https://prithvirajva.com/) at [Pearls Lab](https://pearls-lab.github.io/)🧋.
 
-My research focuses on building <span class="hl">capable, adaptive, and trustworthy LLM agents</span> that can reason, collaborate, and improve from experience. I study <span class="hl">reinforcement learning</span> and other post-training methods for agents in interactive and multi-agent settings, along complementary axes:
+<p class="research-box">My research focuses on building <span class="hl">capable, adaptive, and trustworthy LLM agents</span> that can reason, collaborate, and improve from experience. I study <span class="hl">reinforcement learning</span> and other post-training methods in interactive and multi-agent settings, with particular interests in <span class="uline">RL environment design</span>, <span class="uline">learning from feedback</span>, and <span class="uline">reliable evaluation</span>. My research spans three complementary directions:</p>
 
-- **Reasoning & self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152.pdf)): helping agents reason, explore, and improve from experience on long-horizon, open-ended tasks.
-- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): designing reward signals and preference optimization methods to align agents with multiple, potentially conflicting objectives across verifiable and non-verifiable tasks.
-- **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): enabling agents to learn from user feedback and adapt to evolving individual preferences, using simulated users for training and evaluation.
-
-<p class="broadly">Most broadly, I am interested in keeping increasingly capable agents <span class="hl">safe and aligned</span>: designing RL environments and reward signals robust to reward hacking, developing reliable evaluations and scalable oversight for <span style="white-space: nowrap;">hard-to-verify</span> tasks, and maintaining alignment with diverse human values as agents learn and improve from experience.</p>
+- **Reasoning & self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152.pdf)): enabling agents to reason, explore, and reliably improve from experience on long-horizon, open-ended tasks.
+- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): developing reward signals and preference optimization methods for both verifiable and non-verifiable objectives.
+- **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): adapting agents to evolving individual preferences through user feedback and simulation.
 
 </div>
-
-<div style="clear: both;"></div>
 
 <!-- **Long-term goal.** Build **safe, controllable agentic systems** that reliably complete economically valuable work in the wild, and understand their social and ethical impact when embedded in real decision-making pipelines. -->
 
