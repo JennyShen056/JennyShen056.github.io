@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I will be attending <span style="color: var(--global-theme-color); font-weight: 600;">NeurIPS</span> in San Diego 🏄 and presenting my <a href="https://arxiv.org/pdf/2510.01167" style="font-weight: 600;">new work</a> at the Math-AI Workshop. See you there!
+I will be attending <span style="color: var(--global-theme-color); font-weight: 600;">NeurIPS</span> in San Diego 🏄 and presenting my <a href="https://icml.cc/virtual/2026/poster/61145" style="font-weight: 600;">new work</a> at the Math-AI Workshop. See you there!

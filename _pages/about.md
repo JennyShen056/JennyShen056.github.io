@@ -32,8 +32,8 @@ Hi, welcome to my homepage! I'm a third-year PhD student in Computer Science at 
 
 <p class="research-box">My research focuses on building <span class="hl">capable, adaptive, and trustworthy LLM agents</span> that can reason, collaborate, and improve from experience. I study <span class="hl">reinforcement learning</span> and other post-training methods in interactive and multi-agent settings, with particular interests in <span class="uline">RL environment design</span>, <span class="uline">learning from feedback</span>, and <span class="uline">reliable evaluation</span>. My research spans three complementary directions:</p>
 
-- **Reasoning & recursive self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152.pdf)): enabling agents to reason, explore, and iteratively improve their capabilities through experience.
-- **Alignment & reward modeling** ([MAHALO](https://arxiv.org/abs/2510.01167), [IRPO](https://arxiv.org/abs/2504.15477)): developing reward signals and preference optimization methods for both verifiable and non-verifiable objectives.
+- **Reasoning & recursive self-improvement** ([SAND](https://aclanthology.org/2025.emnlp-main.152/)): enabling agents to reason, explore, and iteratively improve their capabilities through experience.
+- **Alignment & reward modeling** ([MAHALO](https://icml.cc/virtual/2026/poster/61145), [IRPO](https://arxiv.org/abs/2504.15477)): developing reward signals and preference optimization methods for both verifiable and non-verifiable objectives.
 - **Personalization & user simulation** ([PLF](https://arxiv.org/abs/2610.38561)): adapting agents to evolving individual preferences through user feedback and simulation.
 
 </div>

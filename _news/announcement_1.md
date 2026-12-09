@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our new work <a href="https://aclanthology.org/2025.emnlp-main.152.pdf" style="font-weight: 600;">SAND</a> 🏝 is accepted at EMNLP Main. Congratulations to all collaborators! 🎉
+Our new work <a href="https://aclanthology.org/2025.emnlp-main.152/" style="font-weight: 600;">SAND</a> 🏝 is accepted at EMNLP Main. Congratulations to all collaborators! 🎉
