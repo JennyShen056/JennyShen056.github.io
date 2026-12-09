@@ -27,7 +27,7 @@ nav_order: 3
           <div class="col-12">
         {% endif %}
           <h4 class="mb-2" style="font-size: 1.1rem; font-weight: 600;">{{ project.title }}</h4>
-          <p class="mb-2">{{ project.description }}</p>
+          <p class="mb-2"><span style="color: var(--global-theme-color); font-weight: 600;">TL;DR:</span> {{ project.description }}</p>
           {% if project.link %}
             <a href="{{ project.link }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
               {% if project.link_text %}{{ project.link_text }}{% else %}View Project{% endif %}
